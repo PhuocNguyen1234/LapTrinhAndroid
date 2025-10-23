@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#E8F0FE"
+    tools:context=".ListviewActivity">
+
+    <!-- Header -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Danh sách sinh viên"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="#0073FD"
+        android:gravity="center"
+        android:padding="14dp"
+        android:elevation="4dp"
+        android:shadowColor="#55000000"
+        android:shadowDx="1"
+        android:shadowDy="1"
+        android:shadowRadius="2" />
+
+    <!-- Danh sách sinh viên -->
+
+    <!-- Footer -->
+    <ListView
+        android:id="@+id/lvMaSinhVien"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_margin="12dp"
+        android:layout_weight="1"
+        android:background="#FFFFFF"
+        android:clipToPadding="false"
+        android:divider="#CCCCCC"
+        android:dividerHeight="1dp"
+        android:elevation="3dp"
+        android:fadeScrollbars="false"
+        android:padding="10dp"
+        android:scrollbars="vertical" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nguyễn Hữu Phước - 23115053122132"
+        android:textSize="16sp"
+        android:textStyle="italic"
+        android:textColor="#FFFFFF"
+        android:background="#0056C9"
+        android:gravity="center"
+        android:padding="10dp"
+        android:elevation="4dp"
+        android:shadowColor="#33000000"
+        android:shadowDx="1"
+        android:shadowDy="1"
+        android:shadowRadius="2" />
+</LinearLayout>
